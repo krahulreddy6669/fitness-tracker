@@ -1,0 +1,34 @@
+# FitDark — Custom fitness theme
+# Energetic dark theme with vibrant green accents for motivation
+
+[theme]
+base = "dark"
+primaryColor = "#00E676"
+backgroundColor = "#0a0e27"
+secondaryBackgroundColor = "#121833"
+codeBackgroundColor = "#121833"
+textColor = "#e8eaf6"
+linkColor = "#00E5FF"
+borderColor = "#1e2a5a"
+showWidgetBorder = false
+showSidebarBorder = false
+baseRadius = "10px"
+buttonRadius = "full"
+font = "sans serif"
+baseFontSize = 16
+baseFontWeight = 400
+headingFontWeights = [800, 700, 700, 600, 600, 600]
+headingFontSizes = ["44px", "34px", "26px", "20px", "17px", "15px"]
+chartCategoricalColors = ["#00E676", "#00E5FF", "#FF6D00", "#FF4081", "#B388FF", "#FFEA00", "#76FF03"]
+
+greenColor = "#00E676"
+blueColor = "#00E5FF"
+orangeColor = "#FF6D00"
+redColor = "#FF4081"
+yellowColor = "#FFEA00"
+
+[theme.sidebar]
+backgroundColor = "#060a1e"
+secondaryBackgroundColor = "#0f1535"
+codeBackgroundColor = "#0f1535"
+borderColor = "#1a2350"
